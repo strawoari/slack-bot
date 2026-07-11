@@ -1,0 +1,25 @@
+{
+  "name": "slack-bot",
+  "version": "1.0.0",
+  "description": "agent-user interaction",
+  "main": "index.js",
+  "scripts": {
+    "test": "Hello Slack Bot."
+  },
+  "author": "Amy",
+  "license": "ISC",
+  "dependencies": {
+    "@slack/bolt": "^4.7.3",
+    "bullmq": "^5.80.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "ioredis": "^5.11.1",
+    "mongoose": "^9.7.4"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.0",
+    "typescript": "^7.0.2"
+  }
+}
