@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "agent-user interaction",
   "main": "index.js",
+  "type": "module",
   "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
     "test": "Hello Slack Bot."
   },
   "author": "Amy",
@@ -14,7 +17,8 @@
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "ioredis": "^5.11.1",
-    "mongoose": "^9.7.4"
+    "mongoose": "^9.7.4",
+    "openai": "^6.46.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
